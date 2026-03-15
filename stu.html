@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Manager</title>
+    <link rel="stylesheet" href="stud.css">
+</head>
+
+<body>
+
+    <div id="main-container">
+        <header>
+            <h1>Student Manager</h1>
+            <p>Total Students:<span id="student-count">0
+            </span></p>
+        </header>
+
+        <section class="form-section">
+            <form id="student-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter name" required>
+
+                <label for="mobile">Mobile:</label>
+                <input type="tel" id="mobile" placeholder="Enter mobile number" required>
+
+                <label for="address">Address:</label>
+                <input type="text" id="address" placeholder="Enter address" required>
+
+                <button type="submit" class="add-btn">Add Student</button>
+            </form>
+        </section>
+
+        <hr>
+        <section class="list-section">
+            <h3>All Students</h3>
+            <ul id="student-list"></ul>
+        </section>
+   </div>
+   <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+   <script src="student.js"></script>
+    
+</body>
+</html>
