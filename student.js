@@ -12,13 +12,11 @@ window.addEventListener("DOMContentLoaded",()=>{
 
           res.data.forEach(student=>{
             displayOnScreen(student)
-
+          });
             updateCount(res.data.length);
           })
           .catch((err)=>
             console.log(err));
-
-        });
 });
 
 //create with handle form submission
